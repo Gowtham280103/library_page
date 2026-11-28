@@ -1,0 +1,623 @@
+<!doctype html>
+<html>
+<head>   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest - Library</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <!------------------------------------ Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <div class="d-flex align-items-center">
+                <img src="./books.png" class="image" alt="BookNest Logo">
+                <a class="navbar-brand mb-0" href="#">BookNest</a>
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link active navbar" href="#Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active navbar" href="#books">Books</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active navbar" href="#Categories">Categories</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active navbar" href="#AiRecommendation">AI Recommendation</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active navbar" href="#footer">Contact</a>
+                    </li>
+                </ul>
+                <a href=#books><button type="button" class="btn btn-primary btn-lg">
+                    Get Started
+                    <i class="fa-solid fa-circle-arrow-right icon"></i>
+                </button></a>
+                <!-- <div class="modal fade" id="signupModal" tabindex="-1" data-bs-backdrop="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+                <div class="regform mb-3 ps-2">
+                    <h1 class="ps-2 pe-2">Sign Up</h1>
+
+                    <form>
+  <div class="mb-3 ps-3 pe-3">
+    
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" required class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3 ps-3 pe-3">
+    <label for="exampleInputPassword1" required class="form-label">Password</label>
+    <input type="password" required class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 ps-3 pe-3">
+    <label for="exampleInputPassword1" required class="form-label">Retype Password</label>
+    <input type="password" required class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check ps-3">
+    <input type="checkbox" required class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="submit" class="btn btn-primary ps-3" data-bs-toggle="modal" data-bs-target="#SuccessModal">Submit</button>
+  
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Sign Up Message</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Sign Up Successful!
+Welcome to BookNest!
+
+Your account has been created successfully. Start exploring thousands of books and discover your next favourite read!
+      </div>
+      <div class="modal-footer">
+        <!-- <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button> -->
+        <!-- <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Explore Books</button>
+      </div>
+    </div>
+  </div>
+</div>
+  <h6>I have an Account?<a href="#">Sign In</a></h6>
+</form>
+                </div>
+            </div>
+        </div> --> 
+                </div>
+                </div>
+                </div>      
+    </nav>
+    <!----------------------------------- Home Section ------------------->
+    <section id="Home">
+        <div class="homesection d-flex align-items-center">
+            <div class="homeleftcontent">
+                <div class="title">
+                    <h5>AI-Powered Campus Library</h5>
+                </div>
+                <h1 class="maintitle">
+                    Unlock the future of reading with</h1>
+                <span class="titlebooknest">B</span><span class="titlebooknest">o</span><span class="titlebooknest">o</span><span class="titlebooknest">k</span><span class="titlebooknest">N</span><span class="titlebooknest">e</span><span class="titlebooknest">s</span><span class="titlebooknest">t</span>
+                <p> Search 20,000+ titles, get recommendations tuned to your courses, borrow instantly with a QR code,and keep every reading goal on track — all in one place.</p>
+                <input type="text" placeholder="Search for books or Authors" class="search">
+                <div class="buttons">
+                    <button type="button" class="btn btn-primary btn-lg">
+                        Explore More
+                        <i class="fa-solid fa-circle-arrow-right icon"></i>
+                    </button>
+                    <button type="button" class="btn btn-light btn-lg">Join Now</button>
+                </div>
+                <div class="achievements d-flex gap-4">
+                    <div class="bookscount">
+                        <h5 class="bluecolor">25k+</h5>
+                        <h5>Books</h5>
+                    </div>
+                    <div class="bookscount">
+                        <h5 class="bluecolor">12k+</h5>
+                        <h5>Students</h5>
+                    </div>
+                    <div class="bookscount">
+                        <h5 class="bluecolor">98%</h5>
+                        <h5>Maths Accuracy</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="rightimage">
+                <img src="./readingbooks.png" class="readbooks" alt="Students Reading Books">
+            </div>
+        </div>
+    </section>
+    <!-- Featured Books Section -->
+    <section id="books">
+        <div class="bookssection container-fluid">
+            <div class="booktitle d-flex justify-content-between align-items-center">
+                <div class="featuredbooks">
+                    <h1>Featured Books</h1>
+                    <h5 class="booksdescription">
+                        Handpicked reads loved by our community.
+                    </h5>
+                </div>
+                <div class="link">
+                    <h5><a href="#">See All</a></h5>
+                </div>
+            </div>
+            <!-- Book Cards -->
+            <div class="row g-4 mt-3">
+                <!-- Book 1 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card book-card">
+                        <img src="./01_atomic_habits.png" class="card-img-top" alt="Atomic Habits">
+                        <div class="card-body d-flex justify-content-between">
+                            <div class="carddes">
+                                <p class="card-text"><b>Atomic Habits</b></p>
+                                <p class="booksdescription name">James Clear</p>
+                                <p>Self Growth</p>
+                            </div>
+                            <div class="star">
+                                <p><i class="fa-solid fa-star"></i> 4.5</p>
+                                <p class="borrow">Borrow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 2 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card book-card">
+                        <img src="./02_psychology_of_money.png" class="card-img-top" alt="Psychology of Money">
+                        <div class="card-body d-flex justify-content-between">
+                            <div class="carddes">
+                                <p class="card-text"><b>Psychology of Money</b></p>
+                                <p class="booksdescription name">Morgan Housel</p>
+                                <p>Finance</p>
+                            </div>
+                            <div class="star">
+                                <p><i class="fa-solid fa-star"></i> 4.6</p>
+                                <p class="borrow">Borrow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 3 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card book-card">
+                        <img src="./03_think_and_grow_rich.png" class="card-img-top" alt="Think and Grow Rich">
+                        <div class="card-body d-flex justify-content-between">
+                            <div class="carddes">
+                                <p class="card-text"><b>Think and Grow Rich</b></p>
+                                <p class="booksdescription name">Napoleon Hill</p>
+                                <p>Motivation</p>
+                            </div>
+                            <div class="star">
+                                <p><i class="fa-solid fa-star"></i> 4.7</p>
+                                <p class="borrow">Borrow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 4 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card book-card">
+                        <img src="./04_7_habits.png" class="card-img-top" alt="Seven Habits">
+                        <div class="card-body d-flex justify-content-between">
+                            <div class="carddes">
+                                <p class="card-text"><b>7 Habits</b></p>
+                                <p class="booksdescription name">Stephen Covey</p>
+                                <p>Self Growth</p>
+                            </div>
+                            <div class="star">
+                                <p><i class="fa-solid fa-star"></i> 4.4</p>
+                                <p class="borrow">Borrow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 5 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card book-card">
+                        <img src="./05_how_to_win_friends.png" class="card-img-top" alt="How to Win Friends">
+                        <div class="card-body d-flex justify-content-between">
+                            <div class="carddes">
+                                <p class="card-text"><b>Win Friends</b></p>
+                                <p class="booksdescription name">Dale Carnegie</p>
+                                <p>Personality</p>
+                            </div>
+                            <div class="star">
+                                <p><i class="fa-solid fa-star"></i> 4.5</p>
+                                <p class="borrow">Borrow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 6 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card book-card">
+                        <img src="./06_zero_to_one.png" class="card-img-top" alt="Zero to One">
+                        <div class="card-body d-flex justify-content-between">
+                            <div class="carddes">
+                                <p class="card-text"><b>Zero to One</b></p>
+                                <p class="booksdescription name">Peter Thiel</p>
+                                <p>Business</p>
+                            </div>
+                            <div class="star">
+                                <p><i class="fa-solid fa-star"></i> 4.6</p>
+                                <p class="borrow">Borrow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 7 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card book-card">
+                        <img src="./07_lean_startup.png" class="card-img-top" alt="Lean Startup">
+                        <div class="card-body d-flex justify-content-between">
+                            <div class="carddes">
+                                <p class="card-text"><b>Lean Startup</b></p>
+                                <p class="booksdescription name">Eric Ries</p>
+                                <p>Technology</p>
+                            </div>
+                            <div class="star">
+                                <p><i class="fa-solid fa-star"></i> 4.3</p>
+                                <p class="borrow">Borrow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 8 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card book-card">
+                        <img src="./08_deep_work.png" class="card-img-top" alt="Deep Work">
+                        <div class="card-body d-flex justify-content-between">
+                            <div class="carddes">
+                                <p class="card-text"><b>Deep Work</b></p>
+                                <p class="booksdescription name">Cal Newport</p>
+                                <p>Productivity</p>
+                            </div>
+                            <div class="star">
+                                <p><i class="fa-solid fa-star"></i> 4.8</p>
+                                <p class="borrow">Borrow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 9 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card book-card">
+                        <img src="./09_almanack_naval.png" class="card-img-top" alt="Almanack">
+                        <div class="card-body d-flex justify-content-between">
+                            <div class="carddes">
+                                <p class="card-text"><b>Almanack</b></p>
+                                <p class="booksdescription name">Eric Jorgenson</p>
+                                <p>Finance</p>
+                            </div>
+                            <div class="star">
+                                <p><i class="fa-solid fa-star"></i> 4.5</p>
+                                <p class="borrow">Borrow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Book 10 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="card book-card">
+                        <img src="./10_rich_dad_poor_dad.png" class="card-img-top" alt="Rich Dad Poor Dad">
+                        <div class="card-body d-flex justify-content-between">
+                            <div class="carddes">
+                                <p class="card-text"><b>Rich Dad Poor Dad</b></p>
+                                <p class="booksdescription name">Robert Kiyosaki</p>
+                                <p>Finance</p>
+                            </div>
+                            <div class="star">
+                                <p><i class="fa-solid fa-star"></i> 4.7</p>
+                                <p class="borrow">Borrow</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<section id="Categories" class="bookcategories">
+    <div class="categorytitle">
+        <h1>Book Categories</h1>
+        <p class="bluecolor">See All</p>
+    </div>
+    <p class="booksdescription">Browse curated shelves and find exactly what your course or curisity needs</p>
+    <div class="fourcategory">
+        <!------------------------------------First card---------------------------------- -->
+    <div class="technologybox">
+    <div class="categorybox">
+        <i class="fa-solid fa-laptop-file bluecolor icon"></i>
+      
+    </div>
+    <div class="technologycontent">
+        <h4>Technology</h4>
+        <h4 class="booksdescription">3,200 Books</h4>
+    </div>
+    </div>
+    <!------------------------------------Second card---------------------------------- -->
+     <div class="technologybox">
+    <div class="categorybox">
+        <i class="fa-solid fa-brush bluecolor icon"></i>
+      
+    </div>
+    <div class="technologycontent">
+        <h4>Arts</h4>
+        <h4 class="booksdescription">900 Books</h4>
+    </div>
+    </div>
+    <!------------------------------------Third card---------------------------------- -->
+     <div class="technologybox">
+    <div class="categorybox">
+        <i class="fa-solid fa-pen-ruler bluecolor icon"></i>
+      
+    </div>
+    <div class="technologycontent">
+        <h4>design</h4>
+        <h4 class="booksdescription">1000 Books</h4>
+    </div>
+    </div>
+    <!------------------------------------Fourth card---------------------------------- -->
+     <div class="technologybox">
+    <div class="categorybox">
+        <i class="fa-solid fa-heart bluecolor icon"></i>
+      
+    </div>
+    <div class="technologycontent">
+        <h4>Health</h4>
+        <h4 class="booksdescription">4,400 Books</h4>
+    </div>
+    </div>
+    <!------------------------------------Fifth card---------------------------------- -->
+    <div class="technologybox">
+    <div class="categorybox">
+       <i class="fa-solid fa-rocket bluecolor icon"></i>
+      
+    </div>
+    <div class="technologycontent">
+        <h4>Fiction</h4>
+        <h4 class="booksdescription">5,200 Books</h4>
+    </div>
+    </div>
+    </div>
+    <div class="nextfourcategory">
+        <!------------------------------------sixth card---------------------------------- -->
+     <div class="technologybox">
+    <div class="categorybox">
+        <i class="fa-solid fa-wand-magic-sparkles bluecolor icon"></i>
+      
+    </div>
+    <div class="technologycontent">
+        <h4>Fantasy</h4>
+        <h4 class="booksdescription">1,200 Books</h4>
+    </div>
+    </div>
+    <!------------------------------------Seventh card---------------------------------- -->
+     <div class="technologybox">
+    <div class="categorybox">
+        <i class="fa-solid fa-clock-rotate-left bluecolor icon"></i>
+      
+    </div>
+    <div class="technologycontent">
+        <h4>History</h4>
+        <h4 class="booksdescription">5,200 Books</h4>
+    </div>
+    </div>
+    <!------------------------------------Eight card---------------------------------- -->
+     <div class="technologybox">
+    <div class="categorybox">
+        <i class="fa-solid fa-book-atlas bluecolor icon"></i>
+      
+    </div>
+    <div class="technologycontent">
+        <h4>Geograpgy</h4>
+        <h4 class="booksdescription">2,500 Books</h4>
+    </div>
+    </div>
+    <!------------------------------------Ninth card---------------------------------- -->
+     <div class="technologybox">
+    <div class="categorybox">
+       <i class="fa-solid fa-graduation-cap bluecolor icon"></i>
+      
+    </div>
+    <div class="technologycontent">
+        <h4>Education</h4>
+        <h4 class="booksdescription">10,500 Books</h4>
+    </div>
+    </div>
+    <!------------------------------------Tenth card---------------------------------- -->
+     <div class="technologybox">
+    <div class="categorybox">
+        <i class="fa-solid fa-flask bluecolor icon"></i>
+      
+    </div>
+    <div class="technologycontent">
+        <h4>Science</h4>
+        <h4 class="booksdescription">8,200 Books</h4>
+    </div>
+    </div>
+    </div>
+</section>
+<section id="AiRecommendation" class="AiRecommended">
+    <h1 class="font">Why Choose <span class="titlebooknest">B</span><span class="titlebooknest">o</span><span class="titlebooknest">o</span><span class="titlebooknest">k</span><span class="titlebooknest">N</span><span class="titlebooknest">e</span><span class="titlebooknest">s</span><span class="titlebooknest">t</span>
+</h1>
+<h3 class="booksdescription recommeddes"> Everything a model library needs- recommendations,borrowing and tracking - wrapped in an interface that stays out of your way</h3>
+<div class="membershipsection">
+<div class="membershipcard">
+    <h3>MEMBERSHIP</h3>
+    <h4 class="membercard">Free for Students, Always.</h4>
+    <h5>Unlimited borrowing,ai picks and offline reading with a verified student id</h5>
+    <button class="joinnow">Join Now</button>
+</div>
+<div class="AiRecommendation">
+    <div class="airecommendationtitle">
+        <i class="fa-brands fa-bots bluecolor icon"></i>
+        <h3>AI-Recommendation</h3>
+    </div>
+    <p class="booksdescription para">Discover books that match your interests. Our AI-powered system recommends your next favourite read based on your reading preferences.</p>
+</div>
+<div class="AiRecommendation">
+    <div class="airecommendationtitle">
+        <i class="fa-solid fa-clock bluecolor icon"></i>
+        <h3>Instant borrowing</h3>
+    </div>
+    <p class="booksdescription para">Borrow your favourite books instantly without waiting in long queues. With BookNest, you can easily browse the collection, check book availability, and reserve your preferred books in just a few clicks. Enjoy a smooth, quick, and hassle-free borrowing experience anytime, anywhere.</p>
+</div>
+
+</div>
+</section>
+<!-- ---------------------------------------------Running Card------------------------ -->
+<h1 class="align">Some of the Popular books</h1>
+<div class="slider">
+    <div class="slider-track">
+        <div class="slide-group">
+            <div class="running-card">
+                <img src="./01_atomic_habits.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./04_7_habits.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./03_think_and_grow_rich.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./05_how_to_win_friends.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./04_7_habits.png"/>
+            </div>
+        </div>
+        <div class="slide-group">
+            <div class="running-card">
+                <img src="./07_lean_startup.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./09_almanack_naval.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./10_rich_dad_poor_dad.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./08_deep_work.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./06_zero_to_one.png"/>
+            </div>
+        </div>
+        <div class="slide-group">
+            <div class="running-card">
+                <img src="./01_atomic_habits.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./04_7_habits.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./03_think_and_grow_rich.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./05_how_to_win_friends.png"/>
+            </div>
+            <div class="running-card">
+                <img src="./04_7_habits.png"/>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- -------------------------------------Steps to get started-------------------------------------------- -->
+<section id="Getstarted">
+    <div class="getstartedpart">
+        <div class="getstartedtitle">
+            <h1>How It Works</h1>
+        </div>
+        <span class="font">Get started  in Just</span> <span class="bluecolor font">4 simple steps</span>
+        <div class="steps">
+         <div class="card" style="width: 18rem;">
+  <img class="card-img-top" src="./step-1-create-account.svg" alt="Card image cap">
+  <div class="card-body">
+    <h4>Create an Account</h4>
+    <p class="card-text">Sign up using your email or Student ID.</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img class="card-img-top" src="./step-2-find-books.svg" alt="Card image cap">
+  <div class="card-body">
+    <h4>Find Your Books</h4>
+    <p class="card-text">Search books or get AI recommedation.</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img class="card-img-top" src="./step-3-borrow-or-reserve.svg" alt="Card image cap">
+  <div class="card-body">
+   <h4>Easy Borrow or Reserve</h4>
+    <p class="card-text">Borrow books using membership and reserve your spot</p>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img class="card-img-top" src="./step-4-read-and-return.svg" alt="Card image cap">
+  <div class="card-body">
+    <h4>Read and Return</h4>
+    <p class="card-text">Read,Renew if needed and return books on time</p>
+  </div>
+</div>
+    </div>
+</div>
+<div class="video">
+    <video src="./14759309_3840_2160_30fps.mp4"loop muted autoplay ></video>
+    <div class="videocontent">
+            <h1>Discover a World Beyond Books</h1>
+            <h4>Your next great adventure begins here. Explore, discover, and enjoy unlimited knowledge with BookNest.</h4>
+        </div>
+  
+   
+</div>
+<!-- ------------------------------------------------------------------------footer -->
+<footer class="booknest-footer" id="footer">
+    <div class="footer-container">
+        <!-- Brand Section -->
+        <div class="footer-brand">
+            <div class="footer-logo">
+                <img src="./books.png" alt="BookNest Logo">
+                <h2>BookNest</h2>
+            </div>
+            <p> A BookNest platform helping students
+                read better with AI</p>
+        </div>
+        <!-- Quick Links -->
+        <div class="footer-links">
+            <h3>QUICK LINKS</h3>
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#Books">Book</a></li>
+                <li><a href="#Categories">Categories</a></li>
+                <li><a href="#AI">AI Recommendations</a></li>
+                <li><a href="#Membership">Membership</a></li>
+            </ul>
+        </div>
+        <!-- Contact Section -->
+        <div class="footer-contact">
+            <h3>CONTACT</h3>
+            <ul>
+                <li><a href="mailto:hello@booknest.com">hello@booknest.com </a></li>
+                <li><a href="tel:+1555220440">+1 (555) 220-440</a></li>
+                <li>42 Campus Road, Park</li>
+            </ul>
+        </div>
+    </div>
+</footer>
+</section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+ 

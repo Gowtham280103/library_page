@@ -1,0 +1,1032 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+html,body {
+    width: 100%;
+    overflow-x: hidden;
+    background-image: linear-gradient(90deg,gold,red);
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar-collapse {
+    flex-grow: 0.6 !important;
+}
+.navbar:hover{
+    color: blue !important;
+    /* text-decoration: underline; */
+}
+
+.navbar-expand-lg .navbar-nav .nav-link {
+    padding-right: 1.5rem;
+}
+
+button {
+    border-radius: 40px !important;
+}
+
+.image {
+    height: 80px;
+    width: 50px;
+    object-fit: contain;
+}
+
+.icon {
+    font-size: 30px;
+}
+.regform{
+    position: absolute;
+    /* visibility: hidden; */
+    min-height:300px;
+    min-width:500px;
+    background-color: white;
+    top:300px;
+}
+.regform:hover{
+    color:black;
+}
+.regform:checked{
+    opacity: 0;
+}
+h6 a{
+    color:blue;
+    
+}
+
+
+
+/* ================= HOME SECTION ================= */
+
+.homesection {
+    width: 100%;
+    max-width:100%;
+    min-width: 0;
+    min-height: 85vh;
+    background-color: aqua;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    
+
+}
+
+.homeleftcontent {
+    width: 55%;
+    padding: 30px 50px;
+}
+
+.title {
+    display: inline-block;
+    padding: 5px 15px;
+    color: blue;
+    background-color: white;
+    border-radius: 40px;
+}
+
+.title h5 {
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.bluecolor {
+    color: blue;
+    font-size: 20px;
+}
+
+.maintitle {
+    font-size: clamp(35px, 5vw, 75px);
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.titlebooknest {
+    font-size: clamp(45px, 7vw, 100px);
+    color: blueviolet;
+    transition: 1s all;
+    font-weight: bold;
+    
+}
+
+.titlebooknest:hover {
+    position: relative;
+    color: red;
+    top: -15px;
+}
+
+.homeleftcontent p {
+    width: 90%;
+    line-height: 1.7;
+}
+
+.search {
+    width: 80%;
+    height: 45px;
+    border: 2px solid white;
+    margin-top: 20px;
+    border-radius: 40px;
+    padding: 10px 20px;
+    outline: none;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 15px 20px !important;
+}
+
+.achievements {
+    margin-top: 30px;
+}
+
+.bookscount h5 {
+    font-size: 18px;
+}
+
+
+/* ================= HERO IMAGE ================= */
+
+.rightimage {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.readbooks {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* ================= FEATURED BOOKS ================= */
+.bookssection {
+    width: 100%;
+    min-width: 0;
+    min-height: 100px;
+    margin-top: 50px;
+    background-color: white;
+    padding: 50px;
+}
+
+.booktitle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.featuredbooks h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.booksdescription {
+    color: grey;
+}
+
+.link {
+    margin-top: 10px;
+}
+
+.link a {
+    color: blue;
+    text-decoration: underline;
+}
+
+
+/* ================= BOOK CARDS ================= */
+
+.book-card {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid aqua;
+    box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.5);
+    transition: 0.3s all;
+    /* animation:appear 1s linear both;
+    animation-timeline: view();
+    animation-range:entry 0%  entry 100%; */
+}
+/* @keyframes appear {
+   0%{
+        opacity:0;
+        transform: translatey(60px) scale(0.5);
+
+    }
+    100%{
+        opacity:1;
+        transform: translatey(0) scale(1);
+    }
+    
+} */
+
+.book-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.book-card .card-img-top {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    padding: 15px;
+    background-color: white;
+}
+
+.book-card .card-body {
+    padding: 15px;
+}
+
+.book-card p {
+    margin-bottom: 8px;
+}
+
+.carddes {
+    width: 70%;
+    min-width: 0;
+}
+
+.name {
+    margin-top: -5px;
+}
+
+.star {
+    color: blue;
+    width: 30%;
+    font-size: 16px;
+}
+
+.borrow {
+    margin-top: 35px;
+    color: blue;
+    cursor: pointer;
+}
+
+
+/* ================= BOOK CATEGORIES ================= */
+
+.bookcategories {
+    width: 100%;
+    min-width: 0;
+    min-height: 60vh;
+    margin-top: 70px;
+    background-color: rgb(255, 229, 229);
+    padding: 70px 50px;
+}
+
+.categorytitle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.technologybox {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 15px;
+    min-height: 100px;
+    width: 100%;
+    min-width: 0;
+    border-radius: 40px;
+    background-color: white;
+    transition: 0.3s all;
+}
+
+.technologybox .icon {
+    font-size: 30px;
+}
+
+.font {
+    font-size: 90px;
+}
+
+.technologybox:hover {
+    transform: scale(1.2);
+}
+
+.technologybox:hover .bluecolor {
+    color: gold;
+}
+
+.fourcategory,
+.nextfourcategory {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.technologycontent {
+    min-width: 0;
+}
+
+.technologycontent h4 {
+    font-size: 20px;
+    overflow-wrap: break-word;
+}
+
+
+/* ================= AI RECOMMENDED ================= */
+
+.AiRecommended {
+    width: 100%;
+    min-width: 0;
+    min-height: 70vh;
+    background-color: aliceblue;
+    margin-top: 50px;
+    padding: 50px;
+}
+
+.AiRecommended .font {
+    font-size: clamp(35px, 6vw, 90px);
+}
+
+.recommeddes {
+    width: 80%;
+    line-height: 1.6;
+}
+
+
+/* ================= MEMBERSHIP SECTION ================= */
+
+.membershipsection {
+    width: 100%;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.membershipcard {
+    margin-top: 100px;
+    min-height: 250px;
+    width: 100%;
+    min-width: 0;
+    background-color: rgb(129, 17, 233);
+    border-radius: 20px;
+    padding: 30px;
+    color: white;
+}
+
+.membercard {
+    font-weight: 1000;
+}
+
+.joinnow {
+    margin-top: 20px;
+    padding: 10px;
+    width: 120px;
+    border: 2px solid white;
+}
+
+.AiRecommendation {
+    margin-top: 100px;
+    min-height: 250px;
+    width: 100%;
+    min-width: 0;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.airecommendationtitle {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.airecommendationtitle h3 {
+    font-size: 22px;
+}
+
+
+/* ================= RUNNING BOOK SLIDER ================= */
+
+.slider {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    margin-top:30px;
+    min-height: 20vh;
+}
+
+.slider-track {
+    display: flex;
+    width: 100%;
+    animation: moving 15s linear infinite;
+}
+
+.slide-group {
+    display: flex;
+    /* flex-shrink: 0; */
+    gap: 20px;
+    padding-right: 20px;
+}
+
+.running-card {
+    flex: 0 0 215px;
+    height: 300px;
+    background-color: lightblue;
+    border-radius: 15px;
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    /* overflow: hidden; */
+}
+
+.running-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes moving {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-33.333333%);
+    }
+}
+
+
+/* ================= HOW IT WORKS ================= */
+
+.getstartedpart {
+    margin-top: 150px;
+    width: 100%;
+    min-width: 0;
+    background-color: rgb(200, 200, 219);
+    padding: 50px;
+}
+
+.getstartedtitle {
+    text-align: center;
+    min-height: 55px;
+    width: 300px;
+    max-width: 100%;
+    padding: 10px;
+    margin: 0 auto 30px;
+    background-color: lightcoral;
+    border-radius: 40px;
+}
+
+.getstartedtitle h1 {
+    font-size: 25px;
+}
+
+.getstartedpart > .font {
+    font-size: clamp(32px, 5vw, 65px);
+    line-height: 1.2;
+}
+
+.getstartedpart > .bluecolor.font {
+    color: blue;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.steps .card {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.steps .card-img-top {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    padding: 15px;
+}
+
+.steps .card-body {
+    padding: 15px;
+}
+
+.steps .card-body h4 {
+    font-size: 20px;
+}
+
+.steps .card-body p {
+    font-size: 14px;
+}
+
+.align {
+    text-align: center;
+}
+.booknest-footer {
+    width: 100%;
+    background-color: white;
+    padding: 100px 50px;
+}
+video{
+    max-width:100%;
+    min-height:30vh;
+
+}
+.video{
+    min-height:100%;
+    min-width:100%;
+    /* object-fit: cover; */
+    position: relative;
+}
+.videocontent{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    text-align: center;
+    color:cyan;
+    /* background-color: rgba(255,255,255,0.3); */
+    padding: 20px;
+    z-index: 2;
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+
+    align-items: center;
+}
+
+/* Brand */
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.footer-logo h2 {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0;
+    color: black;
+}
+
+.footer-brand p {
+    margin-top: 45px;
+    color: gray;
+    font-size: 20px;
+    line-height: 1.5;
+    max-width: 480px;
+}
+
+/* Quick Links and Contact */
+
+.footer-links h3,
+.footer-contact h3 {
+    margin-top:120px;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: dimgray;
+}
+
+.footer-links ul,
+.footer-contact ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li,
+.footer-contact li {
+    margin-bottom: 18px;
+    font-size: 20px;
+    color: darkgray;
+}
+
+.footer-links a,
+.footer-contact a {
+    text-decoration: none;
+    color: darkgray;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: blue;
+}
+
+
+
+/* ================= TABLET RESPONSIVE ================= */
+
+@media only screen and (max-width: 990px) {
+
+    .homesection {
+        margin-left: 0;
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .homeleftcontent {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .rightimage {
+        width: 100%;
+    }
+
+    .readbooks {
+        width: 90%;
+        height: auto;
+    }
+
+    .navbar-collapse {
+        flex-grow: 1 !important;
+    }
+
+    .fourcategory,
+    .nextfourcategory {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .membershipsection {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .membershipcard {
+        grid-column: span 2;
+        margin-top: 30px;
+    }
+
+    .AiRecommendation {
+        margin-top: 20px;
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .getstartedpart {
+        padding: 40px 30px;
+    }
+    .booknest-footer {
+        padding: 60px 30px;
+    }
+
+    .footer-container {
+        margin-top:150px;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .footer-brand {
+        grid-column: span 2;
+    }
+
+    .footer-brand p {
+        margin-top: 20px;
+    }
+    video{
+    position: relative;
+    max-width:100%;
+    min-height:70vh;
+     overflow: hidden;
+
+}
+  .video{
+        height: 50vh;
+        margin-top:-100px;
+    }
+
+    .videocontent{
+        padding: 15px;
+    }
+
+}
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media only screen and (max-width: 576px) {
+
+    .homeleftcontent {
+        padding: 20px 10px;
+    }
+
+    .maintitle {
+        font-size: 38px;
+    }
+
+    .titlebooknest {
+        font-size: 55px;
+    }
+
+    .homeleftcontent p {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .buttons {
+        gap: 10px;
+    }
+
+    .buttons .btn {
+        font-size: 14px;
+        padding: 12px !important;
+    }
+
+    .achievements {
+        gap: 15px !important;
+    }
+
+    .bookscount h5 {
+        font-size: 14px;
+    }
+
+    .rightimage {
+        width: 100%;
+    }
+
+    .readbooks {
+        width: 100%;
+    }
+
+
+    /* Featured Books */
+
+    .bookssection {
+        padding: 25px 15px;
+    }
+
+    .featuredbooks h1 {
+        font-size: 30px;
+    }
+
+    .booksdescription {
+        font-size: 16px;
+    }
+
+    .booktitle {
+        align-items: center;
+        gap: 10px;
+    }
+
+    .link h5 {
+        font-size: 15px;
+    }
+
+    .book-card .card-img-top {
+        height: 180px;
+    }
+
+    .book-card .card-body {
+        padding: 10px;
+    }
+
+    .carddes {
+        width: 70%;
+    }
+
+    .carddes p {
+        font-size: 14px;
+    }
+
+    .star {
+        font-size: 14px;
+    }
+
+    .borrow {
+        margin-top: 25px;
+    }
+
+
+    /* Categories */
+
+    .bookcategories {
+        padding: 30px 15px;
+    }
+
+    .fourcategory,
+    .nextfourcategory {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        transform: none;
+    }
+
+    .technologybox {
+        width: 100%;
+        min-height: 90px;
+    }
+
+    .technologycontent h4 {
+        font-size: 18px;
+    }
+
+
+    /* AI Recommended */
+
+    .AiRecommended {
+        padding: 30px 15px;
+        margin-top: 30px;
+    }
+
+    .AiRecommended .font {
+        font-size: 38px;
+    }
+
+    .recommeddes {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .membershipsection {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .membershipcard {
+        grid-column: auto;
+        width: 100%;
+        min-width: 0;
+        margin-top: 25px;
+        padding: 20px;
+        font-size: 16px;
+    }
+
+    .membershipcard h3 {
+        font-size: 22px;
+    }
+
+    .membershipcard h4,
+    .membershipcard h5 {
+        font-size: 18px;
+    }
+
+    .AiRecommendation {
+        width: 100%;
+        min-width: 0;
+        margin-top: 15px;
+        padding: 20px;
+    }
+
+    .airecommendationtitle {
+        gap: 12px;
+    }
+
+    .airecommendationtitle h3 {
+        font-size: 20px;
+    }
+
+    .joinnow {
+        width: 120px;
+    }
+
+    .para {
+        font-size: 15px;
+    }
+
+
+    /* Popular Books Slider */
+
+    .slider {
+        min-height: 250px;
+    }
+
+    .running-card {
+        flex: 0 0 160px;
+        height: 160px;
+    }
+
+
+    /* How It Works */
+
+    .getstartedpart {
+        margin-top: 60px;
+        padding: 30px 15px;
+        display: grid;
+        align-items: center;
+        justify-content: center;
+        
+    }
+
+    .getstartedtitle {
+        width: 220px;
+        min-height: 45px;
+        padding: 8px;
+    }
+
+    .getstartedtitle h1 {
+        font-size: 20px;
+    }
+
+    .getstartedpart > .font {
+        font-size: 32px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+        /* align-items: center;
+        justify-content: center; */
+        gap: 20px;
+    }
+
+    .steps .card-img-top {
+        height: 180px;
+    }
+
+    .steps .card-body h4 {
+        font-size: 18px;
+    }
+
+    .steps .card-body p {
+        font-size: 14px;
+    }
+     .booknest-footer {
+        padding: 40px 20px;
+    }
+      .video{
+        margin-top:-280px;
+        min-height: 50vh;
+    }
+    video{
+        min-height:100vh;
+        width:100vw;
+    }
+
+    .videocontent{
+        margin-top: 200px;
+        padding: 15px;
+    }
+    .videocontent h4{
+        font-size:15px;
+    }
+    .footer-container {
+        margin-top:150px;
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-logo h2 {
+        font-size: 28px;
+    }
+
+    .footer-brand p {
+        font-size: 16px;
+        margin-top: 20px;
+    }
+
+    .footer-links h3,
+    .footer-contact h3 {
+        font-size: 20px;
+    }
+
+    .footer-links li,
+    .footer-contact li {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+}
